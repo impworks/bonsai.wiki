@@ -1,5 +1,3 @@
-## Запуск в Synology DSM 7.2+
-
 Чтобы запустить Bonsai на вашем Synology NAS необходимо сделать следующее:
 
 1. Запустить приложение Container Manager. При отсутствии - сначала установить его из Package Manager.
