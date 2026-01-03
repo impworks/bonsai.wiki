@@ -33,6 +33,17 @@ Bonsai предоставляет MCP-интерфейс, через котор�
 
 <img width="711" height="359" alt="image" src="https://github.com/user-attachments/assets/083f3716-fca0-4682-ada9-0cb92b24a2d7" />
 
+## Claude Web
+
+Зайти в настройки, Connectors / Add Custom Connector, заполнить форму:
+
+<img width="549" height="433" alt="image" src="https://github.com/user-attachments/assets/01f91aca-6085-4f36-af3d-b4e742d7f589" />
+
+Bonsai появится последним в списке. При нажатии на кнопку Configure можно выбрать инструменты, которые будут использоваться автоматом без подтверждения:
+
+<img width="923" height="510" alt="image" src="https://github.com/user-attachments/assets/8cd262d0-f807-416a-997e-1ba304ee689d" />
+
+
 ## Возможности
 
 Через MCP можно выполнять следующие действия:
